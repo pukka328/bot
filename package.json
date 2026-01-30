@@ -1,0 +1,19 @@
+{
+  "name": "fun-bot",
+  "version": "1.0.0",
+  "description": "Телеграм-бот для шуток и чисел",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.67.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
